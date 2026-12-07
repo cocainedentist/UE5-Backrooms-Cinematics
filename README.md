@@ -65,6 +65,6 @@ Content
  
 ## Contributors
  
-- [cocainedentist](https://github.com/cocainedentist) (이동현)
+- [cocainedentist](https://github.com/cocainedentist)
 - [wrapp1n](https://github.com/wrapp1n)
  
