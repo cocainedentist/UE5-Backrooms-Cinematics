@@ -60,9 +60,8 @@ Content
  
 ## 사용한 에셋
  
-- 배경음: Backrooms Music Vol.1 (출처 기입)
-- 소품: Fab — 1970's Vintage Television, Old House Number, Debris, Simple Modern Table
-- 그 외 레벨 메시와 캐릭터: 출처 기입
+- 배경음: Backrooms Music Vol.1
+- 소품 및 레벨 메시와 캐릭터: Fab
  
 ## Contributors
  
